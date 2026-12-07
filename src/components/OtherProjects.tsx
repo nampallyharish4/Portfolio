@@ -3,7 +3,7 @@ import Reveal from './Reveal';
 
 const OtherProjects = () => (
   <section id="other-projects" className="section-frame other-projects">
-    <div className="section-label"><span>06</span><span>Other projects</span></div>
+    <div className="section-label"><span>04</span><span>Other projects</span></div>
     <div className="other-projects-heading"><p className="eyebrow">A wider look</p><h2>More experiments,<br /><em>same curiosity.</em></h2></div>
     <div className="project-index">
       <Reveal><a href="https://github.com/nampallyharish4" target="_blank" rel="noreferrer"><span>01</span><strong>GitHub archive</strong><small>Explore the rest of my code and experiments</small><ArrowUpRight size={18} /></a></Reveal>

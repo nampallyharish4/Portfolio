@@ -1,11 +1,7 @@
 import { ArrowUpRight, Github } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
 
-const projects = [
-  { number: '01', title: 'WeatherVision', type: 'Frontend · Solo project', description: 'A responsive weather experience with location-based forecasts, interactive maps, and a focus on fast, clear information.', tech: ['Vue.js', 'Node.js', 'OpenWeather API'], github: 'https://github.com/nampallyharish4/WeatherVision.git', live: 'https://weather-visoin.netlify.app/', image: '/work-weathervision.png', tone: 'project-sky' },
-  { number: '02', title: 'E-Commerce Platform', type: 'Full-stack build', description: 'A complete commerce flow built around product discovery, a considered checkout experience, and Stripe payments.', tech: ['React', 'Node.js', 'MongoDB', 'Stripe'], github: '', live: '', image: '/work-commerce.png', tone: 'project-rust' },
-  { number: '03', title: 'Task Management App', type: 'Frontend · Collaboration', description: 'A real-time collaborative task manager designed to make shared work easier to see, move, and finish.', tech: ['React', 'TypeScript', 'Firebase'], github: '', live: '', image: '/work-taskflow.png', tone: 'project-olive' },
-];
+import projects from '../data/projects.generated';
 
 const Projects = () => (
   <section id="projects" className="section-frame section-projects">
