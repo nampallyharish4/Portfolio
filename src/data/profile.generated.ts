@@ -1,8 +1,8 @@
 const profile = {
   "portrait": "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_20261122_191233.png-hk442AwLKBUp7vEydjrsijRrFEWjIL.webp",
-  "heroIntro": "I’m Harish, a full-stack engineer in Hyderabad. I build dependable web products with Java, Spring Boot, React, and Next.js—bringing clear thinking to complex problems and care to every detail.",
-  "aboutLead": "I’m a full-stack engineer who enjoys taking a product from a fuzzy problem to a clear, reliable experience. I work across Java, Spring Boot, React, and Next.js, connecting thoughtful interfaces with solid engineering.",
-  "aboutDetail": "I value clean architecture, practical collaboration, and the small decisions that make software easier to use and trust. I’m open to frontend and full-stack opportunities where I can contribute, keep learning, and ship meaningful work."
+  "heroIntro": "I’m Harish, a Java full-stack developer in Hyderabad. I build reliable Spring Boot services and React interfaces, and I’ve recently worked on Google Cloud infrastructure and applied AI workflows.",
+  "aboutLead": "I build full-stack products across Java, Spring Boot, React, and TypeScript, from restaurant operations platforms to cafe POS systems. My recent work also explores Google Cloud, multi-agent workflows, and multimodal retrieval.",
+  "aboutDetail": "I focus on clear service boundaries, secure role-based access, automated testing, and measurable performance improvements. I’ve built with PostgreSQL and MySQL, shipped Dockerized services, and worked across AWS and Google Cloud."
 } as const;
 
 export default profile;
