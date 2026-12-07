@@ -6,7 +6,6 @@ import TechnicalSkills from './components/TechnicalSkills';
 import Projects from './components/Projects';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import Experience from './components/Experience';
 import OtherProjects from './components/OtherProjects';
 import ScrollProgress from './components/ScrollProgress';
 import Education from './components/Education';
@@ -23,7 +22,6 @@ function App() {
           <TechnicalSkills />
           <Projects />
           <OtherProjects />
-          <Experience />
           <Education />
           <Contact />
         </main>
