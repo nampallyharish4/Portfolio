@@ -4,7 +4,7 @@ import portfolio from '../data/portfolio.generated';
 
 const Education = () => (
   <section id="education" className="section-frame section-education">
-    <div className="section-label"><span>06</span><span>Education & credentials</span></div>
+    <div className="section-label"><span>05</span><span>Education & credentials</span></div>
     <div className="education-layout">
       <div><p className="eyebrow">The foundation</p><h2>Always a<br /><em>student.</em></h2><p className="education-intro">Computer science education, industry-recognized certifications, and continued learning across cloud and applied AI.</p></div>
       <div className="education-records">
