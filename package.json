@@ -4,15 +4,21 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "npm run cms:build",
     "dev": "vite",
+    "prebuild": "npm run cms:build",
     "build": "vite build",
+    "cms:build": "node scripts/build-cms-data.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
+    "jiti": "^2.7.0",
     "lucide-react": "^0.344.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "v0-cms": "^0.1.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^9.9.1",

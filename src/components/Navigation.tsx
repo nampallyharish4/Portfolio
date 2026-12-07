@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Menu, X } from 'lucide-react';
+import { ArrowUpRight, Menu, X } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
 import { useActiveSection, useSmoothScroll } from '../hooks/useScrollEffect';
 
@@ -29,15 +29,15 @@ const Navigation = () => {
           <span className="wordmark-mark">NH</span>
           <span className="wordmark-name">Nampally Harish</span>
         </button>
-        <div className={`nav-links ${isOpen ? 'is-open' : ''}`}>
+        <div id="primary-navigation" className={`nav-links ${isOpen ? 'is-open' : ''}`}>
           {navItems.map((item) => (
             <button className={activeSection === item.id ? 'nav-active' : ''} key={item.id} onClick={() => goTo(item.id)}>{item.label}</button>
           ))}
-          <a href="/Nampally_Harish_Resume.pdf" download className="nav-resume">Resume <span>↗</span></a>
+          <a href="/Nampally_Harish_Resume.pdf" download className="nav-resume">Resume <ArrowUpRight size={14} aria-hidden="true" /></a>
         </div>
         <div className="nav-actions">
           <ThemeToggle />
-          <button className="menu-toggle" onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? 'Close menu' : 'Open menu'} aria-expanded={isOpen}>
+          <button className="menu-toggle" onClick={() => setIsOpen(!isOpen)} aria-label={isOpen ? 'Close menu' : 'Open menu'} aria-expanded={isOpen} aria-controls="primary-navigation">
             {isOpen ? <X size={21} /> : <Menu size={21} />}
           </button>
         </div>

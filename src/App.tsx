@@ -8,8 +8,6 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Experience from './components/Experience';
 import OtherProjects from './components/OtherProjects';
-import Loader from './components/Loader';
-import Cursor from './components/Cursor';
 import ScrollProgress from './components/ScrollProgress';
 import Education from './components/Education';
 
@@ -17,8 +15,6 @@ function App() {
   return (
     <ThemeProvider>
       <div className="site-shell">
-        <Loader />
-        <Cursor />
         <ScrollProgress />
         <Navigation />
         <main>
