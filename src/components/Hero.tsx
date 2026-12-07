@@ -21,7 +21,7 @@ const Hero = () => {
         </div>
       </div>
       <figure className="hero-portrait">
-        <img src="/hero-profile.png" alt="Nampally Harish at a technology event" width="626" height="780" loading="eager" />
+        <img src={profile.portrait} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = '/hero-profile.png'; }} alt="Nampally Harish in a Google Cloud hoodie" width="626" height="780" loading="eager" />
         <figcaption><span>Nampally Harish</span><span>Hyderabad, India</span></figcaption>
       </figure>
       <button className="scroll-cue" onClick={() => scrollToElement('about', 84)}><span>Scroll to explore</span><ArrowDownRight size={17} /></button>

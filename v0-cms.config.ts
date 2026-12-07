@@ -7,6 +7,7 @@ export default defineConfig({
       label: 'Profile',
       body: false,
       schema: z.object({
+        portrait: fields.image(),
         heroIntro: fields.textarea(),
         aboutLead: fields.textarea(),
         aboutDetail: fields.textarea(),
