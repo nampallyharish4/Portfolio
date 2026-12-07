@@ -1,15 +1,21 @@
 import { ArrowUpRight } from 'lucide-react';
 import Reveal from './Reveal';
+import portfolio from '../data/portfolio.generated';
 
 const Education = () => (
   <section id="education" className="section-frame section-education">
     <div className="section-label"><span>06</span><span>Education & credentials</span></div>
     <div className="education-layout">
-      <div><p className="eyebrow">The foundation</p><h2>Always a<br /><em>student.</em></h2><p className="education-intro">A computer science foundation shaped by hands-on building, from diploma studies through engineering.</p></div>
+      <div><p className="eyebrow">The foundation</p><h2>Always a<br /><em>student.</em></h2><p className="education-intro">Computer science education, industry-recognized certifications, and continued learning across cloud and applied AI.</p></div>
       <div className="education-records">
-        <Reveal><article className="education-record"><span className="education-period">Nov 2022 — Aug 2025</span><div><h3>B.Tech in Computer Science and Engineering</h3><p>JNTUH University College of Engineering</p><small>Rajanna Sircilla, Telangana</small></div></article></Reveal>
-        <Reveal delay={140}><article className="education-record"><span className="education-period">Jun 2018 — May 2021</span><div><h3>Diploma in Computer Engineering</h3><p>Sri Indu Institute of Engineering and Technology</p><small>Ibrahimpatnam, Telangana</small></div></article></Reveal>
-        <Reveal delay={280}><a className="resume-link" href="/Nampally_Harish_Resume.pdf" target="_blank" rel="noreferrer">View full resume <ArrowUpRight size={15} /></a></Reveal>
+        {portfolio.education.map((item, index) => <Reveal key={item.degree} delay={index * 100}><article className="education-record"><span className="education-period">{item.period}</span><div><h3>{item.degree}</h3><p>{item.institution}</p><small>{item.location}</small></div></article></Reveal>)}
+        <div className="credentials-block">
+          <h3>Certifications & achievement</h3>
+          <div className="credentials-grid">
+            {portfolio.credentials.map((item, index) => <Reveal key={item.name} delay={index * 50}><article className="credential-card"><span>{item.kind === 'achievement' ? 'Achievement' : item.issuer}</span><h4>{item.name}</h4><p>{item.description}</p></article></Reveal>)}
+          </div>
+        </div>
+        <Reveal><a className="resume-link" href="/Nampally_Harish_Resume.pdf" target="_blank" rel="noreferrer">View full resume <ArrowUpRight size={15} /></a></Reveal>
       </div>
     </div>
   </section>

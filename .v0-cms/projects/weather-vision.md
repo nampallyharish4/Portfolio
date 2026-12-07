@@ -10,6 +10,6 @@ githubUrl: https://github.com/nampallyharish4/WeatherVision.git
 liveUrl: https://weather-visoin.netlify.app/
 image: /work-weathervision.png
 tone: project-sky
-status: featured
+status: archive
 order: 1
 ---

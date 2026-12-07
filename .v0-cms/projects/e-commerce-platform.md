@@ -9,6 +9,6 @@ technologies:
   - Stripe
 image: /work-commerce.png
 tone: project-rust
-status: featured
+status: archive
 order: 2
 ---

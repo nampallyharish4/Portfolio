@@ -1,15 +1,15 @@
 import Reveal from './Reveal';
+import portfolio from '../data/portfolio.generated';
 
 const Experience = () => (
   <section id="experience" className="section-frame section-experience">
     <div className="section-label"><span>05</span><span>Experience</span></div>
     <div className="timeline-heading">
       <div><p className="eyebrow">The path so far</p><h2>Learning by<br /><em>making.</em></h2></div>
-      <p>This portfolio currently documents my independent project work and the direction I’m taking next.</p>
+      <p>Hands-on product work across Java services, React interfaces, and cloud-backed systems.</p>
     </div>
     <div className="timeline">
-      <Reveal><div className="timeline-item"><span className="timeline-dot" /><span className="timeline-date">01 / Project practice</span><div><h3>Independent full-stack work</h3><p>Building and refining web applications across Java, Spring Boot, React, Next.js, Node.js, and cloud-backed tools. See the selected work above for the projects currently documented here.</p></div></div></Reveal>
-      <Reveal delay={120}><div className="timeline-item"><span className="timeline-dot" /><span className="timeline-date">02 / Next chapter</span><div><h3>Open to frontend & full-stack roles</h3><p>Looking for a team working on meaningful products in fintech, startups, or high-quality engineering environments.</p></div></div></Reveal>
+      {portfolio.experience.map((item, index) => <Reveal key={item.company} delay={index * 100}><article className="timeline-item"><span className="timeline-dot" /><span className="timeline-date">{item.period}</span><div><h3>{item.role}</h3><p className="experience-company">{item.company} · {item.location}</p><ul className="experience-details">{item.details.map((detail) => <li key={detail}>{detail}</li>)}</ul></div></article></Reveal>)}
     </div>
   </section>
 );

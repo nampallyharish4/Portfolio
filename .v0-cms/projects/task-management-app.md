@@ -8,6 +8,6 @@ technologies:
   - Firebase
 image: /work-taskflow.png
 tone: project-olive
-status: featured
+status: archive
 order: 3
 ---
