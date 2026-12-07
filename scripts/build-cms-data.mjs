@@ -6,6 +6,12 @@ const jiti = createJiti(import.meta.url);
 const { default: config } = await jiti.import('../v0-cms.config.ts');
 const cms = createCms({ config });
 const entries = await cms.getEntries('projects');
+const profiles = await cms.getEntries('profile');
+const profile = profiles.find(({ slug }) => slug === 'harish');
+
+if (!profile) {
+  throw new Error('Add the Harish profile in .v0-cms/profile before building.');
+}
 
 const projects = entries
   .filter(({ data }) => data.status === 'featured')
@@ -29,4 +35,9 @@ if (projects.length === 0) {
 await writeFile(
   new URL('../src/data/projects.generated.ts', import.meta.url),
   `const projects = ${JSON.stringify(projects, null, 2)} as const;\n\nexport default projects;\n`,
+);
+
+await writeFile(
+  new URL('../src/data/profile.generated.ts', import.meta.url),
+  `const profile = ${JSON.stringify(profile.data, null, 2)} as const;\n\nexport default profile;\n`,
 );

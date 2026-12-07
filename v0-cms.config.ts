@@ -3,6 +3,15 @@ import { defineCollection, defineConfig, fields } from 'v0-cms/config';
 
 export default defineConfig({
   collections: {
+    profile: defineCollection({
+      label: 'Profile',
+      body: false,
+      schema: z.object({
+        heroIntro: fields.textarea(),
+        aboutLead: fields.textarea(),
+        aboutDetail: fields.textarea(),
+      }),
+    }),
     projects: defineCollection({
       label: 'Projects',
       body: false,
